@@ -289,6 +289,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Zenable](https://docs.zenable.io/integrations/mcp/getting-started)** - Clean up sloppy AI code and prevent vulnerabilities
 - **[ZenML](https://github.com/zenml-io/mcp-zenml)** - Interact with your MLOps and LLMOps pipelines through your [ZenML](https://www.zenml.io) MCP server
 - **[AnyCrawl](https://github.com/any4ai/anycrawl-mcp-server)** - [AnyCrawl](https://anycrawl.dev) MCP Server, Powerful web scraping and crawling for Cursor, Claude, and other LLM clients via the Model Context Protocol (MCP).
+- **[JieFengXP Amazon MCP](https://github.com/hnnu09/jiefeng-amazon-mcp)** - Hosted Streamable HTTP MCP server for Amazon sellers by [JieFengXP](https://www.jiefengxp.com/mcp), covering 14 marketplaces with 68 tools and 14 SOP skills for product research, reverse ASIN keyword lookup, 24H PPC ad replay, and FBA profit modeling. Free to use upon login (30,000 free monthly credits, no credit card required).
 
 ## Community Servers
 
